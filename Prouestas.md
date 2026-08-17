@@ -1,5 +1,3 @@
-# Propuestas
-
 A continuación se presentan las propuestas de proyecto:
 
 ### Santiago Sánchez Moya
