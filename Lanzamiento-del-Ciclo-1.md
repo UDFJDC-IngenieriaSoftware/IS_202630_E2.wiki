@@ -6,19 +6,19 @@ SPAZIO es una plataforma que permite a las personas publicar, buscar y reservar 
 
 ---
 
-## 👤 Líder del equipo
+## Líder del equipo
 
 **Líder:**
 
 ---
 
-## 📋 Reglas de funcionamiento del equipo
+## Reglas de funcionamiento del equipo
 
 Para garantizar una buena organización y el cumplimiento de las actividades, se establecen las siguientes reglas:
 
 ---
 
-## 👥 Integrantes del equipo
+## Integrantes del equipo
 
 | Apellido | Nombre | Usuario Uniandes | Usuario GitHub |
 |---|---|---|---|
