@@ -20,9 +20,9 @@ Para garantizar una buena organización y el cumplimiento de las actividades, se
 
 ## Integrantes del equipo
 
-| Apellido | Nombre | Usuario Uniandes | Usuario GitHub |
+| Apellido | Nombre | Usuario Udistrital | Usuario GitHub |
 |---|---|---|---|
-| Umaña Pire | Edgar Andrés |  eaumanap@udistrital.edu.co |  |
+| Umaña Pire | Edgar Andrés |  eaumanap@udistrital.edu.co | AndUm423 |
 | Cardozo Fajardo | Juan David | Judcardozof@udistrital.edu.co | fajardojuan402-pixel|
 | Sánchez Moya | Santiago |  sansanchezm@udistrital.edu.co |  |
 
