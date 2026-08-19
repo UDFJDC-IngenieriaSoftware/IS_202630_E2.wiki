@@ -16,8 +16,6 @@ SPAZIO es una plataforma que permite a las personas publicar, buscar y reservar 
 
 Para garantizar una buena organización y el cumplimiento de las actividades, se establecen las siguientes reglas organizadas según cinco áreas: **trabajo, puntualidad, reuniones, comunicación y calidad**. Además, se basan en prácticas de ingeniería de software y en el marco de trabajo **Kanban**. Kanban se ajusta a este contexto porque no depende de un Product Owner que represente a un cliente, y funciona bien con equipos pequeños que necesitan flexibilidad de flujo continuo en vez de Sprints cerrados.
  
----
- 
 ### 🔧 Trabajo
  
 #### 1. Compromiso con las tarjetas que se toman
@@ -25,8 +23,6 @@ Cada tarea (tarjeta en el tablero Kanban: Trello/GitHub Projects/Notion) que alg
  
 #### 2. Límite de trabajo en progreso (WIP Limit)
 Cada persona trabaja en máximo **2 tarjetas a la vez**. Esto evita empezar muchas cosas y no terminar ninguna, y hace visible cuándo alguien del equipo está sobrecargado antes de que se vuelva un problema.
- 
----
  
 ### ⏰ Puntualidad
  
@@ -36,8 +32,6 @@ La reunión corta del equipo (10-15 min, para revisar el tablero) empieza a la h
 #### 4. Cumplimiento de fechas acordadas
 Si una tarea tiene fecha límite acordada por el equipo, se cumple o se avisa **antes** de que venza, nunca después. Un aviso a tiempo permite reorganizar el trabajo entre los 3; un aviso tarde ya no.
  
----
- 
 ### 🗓️ Reuniones
  
 #### 5. Reuniones con propósito y cierre claro
@@ -46,8 +40,6 @@ Ninguna reunión se hace "porque toca". Se define de antemano qué se va a revis
 #### 6. Revisión periódica del flujo de trabajo
 Cada semana (o quincena) el equipo dedica un espacio corto a revisar cómo va el proyecto en conjunto: qué tareas se están demorando, dónde se acumulan tarjetas, qué ajustar del proceso. Es el equivalente a una Retrospectiva, adaptado a Kanban.
  
----
- 
 ### 💬 Comunicación
  
 #### 7. Comunicación centralizada y trazable
@@ -55,8 +47,6 @@ Toda decisión técnica, bloqueo o cambio de alcance se registra en el canal ofi
  
 #### 8. Bloqueos se reportan de inmediato
 Si una tarea se traba (falta información, depende de otra persona, hay un error técnico), se marca como **"Bloqueada"** en el tablero y se avisa al equipo el mismo día. En un equipo de 3, un bloqueo sin resolver puede detener todo el proyecto, no solo una tarea.
- 
----
  
 ### ✅ Calidad
  
