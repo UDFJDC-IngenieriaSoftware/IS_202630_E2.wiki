@@ -23,3 +23,7 @@ A continuación se presentan las propuestas de proyecto:
 [Ver presentación](https://udistritaleduco-my.sharepoint.com/:p:/g/personal/judcardozof_udistrital_edu_co/IQCn8bwgNefGT5FTWmAwYXkvAbOnVjCsPd4FBl2lnB01c5k?e=QzXqge)
 
 ---
+
+### Propuesta escogida 
+*Video*
+[Ver Video](https://udistritaleduco-my.sharepoint.com/:v:/g/personal/judcardozof_udistrital_edu_co/IQCaJ3lKz4lER7vkZJzjgSBOAR4fy7L34lITHAxcNIh1Gxo?e=Pk9LA0)
