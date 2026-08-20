@@ -8,8 +8,8 @@ SPAZIO es una plataforma que permite a las personas publicar, buscar y reservar 
 
 ## Líder del equipo
 
-**Líder:**
-
+**Líder:** 
+Umaña Pire Edgar Andrés
 ---
 
 ## Reglas de funcionamiento del equipo
