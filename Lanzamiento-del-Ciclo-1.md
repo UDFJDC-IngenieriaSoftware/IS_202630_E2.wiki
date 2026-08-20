@@ -5,10 +5,9 @@
 SPAZIO es una plataforma que permite a las personas publicar, buscar y reservar espacios físicos disponibles por un tiempo determinado.
 
 ---
+## 👤 Líder del equipo
 
-## Líder del equipo
-
-*Líder:* Umaña Pire Edgar Andrés
+**Líder:** Umaña Pire Edgar Andrés
 ---
 
 ## Reglas de funcionamiento del equipo
